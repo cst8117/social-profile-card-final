@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  background-color:whitesmoke;
+  font-family: "Roboto Condensed", sans-serif;
+}
+
+.card {
+  box-sizing: border-box;
+  width: 450px;
+  margin: 2rem auto;
+  background-color: white;
+  border: 1px solid seagreen;
+}
+
+.card-header, .card-body, .card-footer {
+  padding: 2rem 1rem;
+}
+
+.card-header {
+  background-color:mediumseagreen;
+}
+
+.card-avatar {
+  box-sizing: border-box;
+  display: block;
+  width: 200px;
+  margin: auto;
+  border: 3px solid seagreen;
+  border-radius: 50%;
+}
+
+.card-body {
+  text-align: center;
+}
+
+.card-title, .card-subtitle {
+  margin: 0.5rem;
+  padding: 0;
+}
+
+.card-title {
+  font-size: 2.5rem;
+}
+
+.card-subtitle {
+  color: gray;
+  font-weight: 300;
+}
+
+.card-link {
+  display: block;
+  padding: 1rem 1.5rem;
+  margin: 0.5rem;
+  background-color: mediumseagreen;
+  border: 1px solid seagreen;
+  color: white;
+  font-size: 1.5rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.card-link:hover {
+  background-color: seagreen;
+}

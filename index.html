@@ -4,18 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Social Profile Card</title>
+  <link rel="stylesheet" href="style.css">
   <style>
     .attribution { font-size: 11px; text-align: center; }
     .attribution a { color: mediumseagreen; }
   </style> 
 </head>
 <body>
-  John Doe
-  Web Developer
-  <a href="https://github.com" target="_blank">GitHub</a>
-  <a href="https://codepen.io" target="_blank">CodePen</a>
-  <a href="https://linkedin.com" target="_blank">LinkedIn</a>
-     
+  <main class="main">
+    <section class="card">
+      <header class="card-header">
+         <img class="card-avatar" src="images/avatar.png" alt="Avatar of man with glasses">
+      </header>
+      <div class="card-body">
+        <h1 class="card-title">John Doe</h1>
+        <h2 class="card-subtitle">Web Developer</h2>
+      </div>
+      <footer class="card-footer">
+        <a class="card-link" href="https://github.com" target="_blank">GitHub</a>
+        <a class="card-link" href="https://codepen.io" target="_blank">CodePen</a>
+        <a class="card-link" href="https://linkedin.com" target="_blank">LinkedIn</a>
+      </footer>
+    </section>
+  </main>
   <footer class="attribution">
     <a href="https://www.freepik.com/free-vector/blond-man-with-glasses_137411151.htm">Image by gstudioimagen on Freepik</a>
   </footer>
